@@ -1812,6 +1812,38 @@ input, select, textarea {
 					border-bottom-right-radius: 0;
 				}
 
+/* Equal-size feature cards (home page) */
+
+	.row.equal-cards > div {
+		display: flex;
+	}
+
+		.row.equal-cards .box.feature {
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+		}
+
+			.row.equal-cards .box.feature .image img {
+				display: block;
+				width: 100%;
+				aspect-ratio: 3 / 2;
+				object-fit: cover;
+				padding: 0;
+			}
+
+			.row.equal-cards .box.feature .inner {
+				flex: 1;
+			}
+
+		@media screen and (min-width: 981px) {
+
+			.row.equal-cards .box.feature header {
+				min-height: 2.8em;
+			}
+
+		}
+
 /* Icons */
 
 	.icon {
